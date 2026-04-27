@@ -38,14 +38,8 @@ button {
   width: 60px;
   height: 60px;
   border: none;
+  font-size: medium;
 }
-
-button:hover {
-  background-color: var(--btn-num);
-  color: var(--text-white);
-  font-weight: bold;
-}
-
 
 .input {
   display: grid;
@@ -62,7 +56,7 @@ button:hover {
 #display {
   border: none;
   width: 100%;
-  height: 30px;
+  height: 50px;
   font-size: 20px;
   border-radius: 10px;
   text-align: left;
@@ -71,4 +65,22 @@ button:hover {
 input:focus {
   border: none;
   outline: none;
+}
+
+.btn-operator {
+  background-color: var(--btn-op);
+}
+
+.btn-operator:hover {
+  background-color: var(--text-white);
+  color: var(--bg-color);
+}
+
+.btn-number:hover {
+  background-color: var(--btn-num);
+  color: var(--text-white);
+}
+
+.btn-equal {
+  background-color: var(--btn-op);
 }
